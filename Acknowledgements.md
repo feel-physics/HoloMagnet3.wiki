@@ -1,0 +1,16 @@
+- Susuka High School, Teacher Masaki Tabata
+- Mie High School, Teacher Ryosuke Murata and Teacher Hiroki Kawada
+- Prefectural Aichi High School of Technology and Engineering, Teacher Daisuke Kawada
+- Tokyo Gakugei University Senior High School, Teacher Takuya Ohnishi
+- Tsu Higashi High School, Teacher Tetsuya Sano
+- St. Giles Cambridge School, Teacher Philip
+- Japan International Cooperation Agency (JICA) volunteer, Dr. Norihiro Sugimoto
+- Japan International Cooperation Agency (JICA) volunteer, Mr. Akihiro Sakai
+- Kobe City Africa Business Mission Coordinator, Samuel IMANISHIMWE
+- Kobe Institute of Computing Business Development Director, Dr. Nick Barua
+- Integrated Polytechnic Regional College (IPRC) Tumba, Principal MUTABAZI Rita Clémence
+- University of Rwanda Dept of Computer Engineering Associate Professor, Dr. Santhi Kumaran
+- Tomoki Hayashi
+- Koji Matsui
+- All staffs in share office BizSquare Yokkaichi
+- 300 students who gave me their feedbacks in Japan, UK, Ghana, Rwanda, US
