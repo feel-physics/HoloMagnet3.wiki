@@ -1,5 +1,3 @@
-## Structure
-
 This is the structure figure of the app.
 
 ![StructureDiagram](https://user-images.githubusercontent.com/129954/58148478-dc566200-7c99-11e9-89ed-abb2a20f726b.png)
